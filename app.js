@@ -374,7 +374,7 @@ function nicheLabelOf(key) { const n = NICHES.find((x) => x.key === key); return
 function styleOf(id) { return STYLE_DESCRIPTORS.find((s) => s.id === id) || STYLE_DESCRIPTORS[0]; }
 
 function assemblePrompt({ businessName, nicheLabel, location, offer, moduleLabels, styleText }) {
-  const nicheLower = nicheLabel.replace(/\//g, " / ").toLowerCase();
+  const nicheLower = nicheLabel.toLowerCase();
   let sentence1 = `Create a premium cinematic website for a ${nicheLower}`;
   if (businessName) sentence1 += ` called "${businessName}"`;
   if (location) sentence1 += ` in ${location}`;
